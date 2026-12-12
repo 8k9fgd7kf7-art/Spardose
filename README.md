@@ -100,6 +100,15 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.2.2 – 12.12.2026
+**Designoptimierung**
+
+- Modernes Haus-Symbol für den Übersichtsbutton.
+- Schriftzeichen durch eine SVG-Grafik ersetzt.
+- Automatische Farbanpassung an Hell- und Dunkelmodus.
+- Service-Worker-Cache aktualisiert.
+- Bestehende Datenbankstruktur beibehalten.
+
 ### Version 1.2.1 – 12.12.2026
 **Fehlerkorrektur**
 
