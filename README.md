@@ -1,1 +1,168 @@
-# Spardose
+
+# 🐷 Meine Spardose
+
+![Version](https://img.shields.io/badge/Version-1.2.1-green)
+![Plattform](https://img.shields.io/badge/Plattform-iOS-blue)
+![Kosten](https://img.shields.io/badge/Kosten-Kostenlos-green)
+![Offline](https://img.shields.io/badge/Offline-Verfügbar-orange)
+![Speicherung](https://img.shields.io/badge/Speicherung-Lokal-lightgrey)
+
+## 📖 Über die App
+
+**Meine Spardose** ist eine Progressive Web App (PWA) zur
+digitalen Verwaltung einer physischen Spardose.
+
+Die App ermöglicht die genaue Erfassung von Bargeldbeständen,
+Einnahmen und Ausgaben anhand einzelner Münzen und Geldscheine.
+Unterstützt werden alle regulären Euro-Münzen von 1 Cent bis
+2 Euro sowie der 5-Euro-Geldschein.
+
+Die Anwendung wurde speziell für das iPhone entwickelt und
+funktioniert ohne Anmeldung, ohne laufende Kosten und auch
+ohne aktive Internetverbindung.
+
+## 🚀 App öffnen
+
+[**Meine Spardose starten**](https://8k9fgd7kf7-art.github.io/Spardose/)
+
+## ✨ Funktionen
+
+### 💰 Bargeldverwaltung
+
+- Erfassung eines Anfangsbestandes
+- Stückgenaue Verwaltung des Bargeldbestandes
+- Buchung von Einnahmen und Ausgaben
+- Optionale Buchungsbezeichnungen
+- Automatische Zeitstempel
+- Bestandskorrekturen und Inventur
+- Prüfung auf ausreichenden Bargeldbestand
+- Realitätsnahe Geldabbildungen
+
+### 📋 Buchungsverlauf
+
+- Chronologische Übersicht aller Buchungen
+- Auf- und einklappbare Buchungsdetails
+- Nachträgliche Bearbeitung von Buchungen
+- Löschen fehlerhafter Buchungen
+- Automatische Neuberechnung des Bestandes
+
+### 📊 Statistik
+
+- Tageseinnahmen
+- Monatseinnahmen
+- Jahreseinnahmen
+- Gesamteinnahmen
+- Ausgabenübersicht
+- Grafische Darstellung des Sparfortschritts
+- Individuell einstellbares Sparziel
+
+### 🎨 Darstellung
+
+- Für das iPhone optimierte Benutzeroberfläche
+- Hellmodus
+- Dunkelmodus
+- Automatische Anpassung an die Systemeinstellung
+- Eigenes App-Icon
+- Grafische Darstellung der Spardose
+
+### 🔒 Datenschutz und Datensicherung
+
+- Lokale Speicherung mittels IndexedDB
+- Keine Registrierung erforderlich
+- Keine Übertragung von Buchungsdaten an einen Server
+- Offline-Nutzung
+- Export und Import von JSON-Sicherungsdateien
+- Sicherung sämtlicher Buchungen und Einstellungen
+- Erhalt der Daten bei kompatiblen App-Updates
+
+## 📱 Installation auf dem iPhone
+
+1. App-Link in Safari öffnen.
+2. Auf das Teilen-Symbol tippen.
+3. „Zum Home-Bildschirm“ auswählen.
+4. Installation bestätigen.
+5. App über das neue Symbol starten.
+
+Eine Installation über den App Store ist nicht erforderlich.
+
+## 🛠️ Technische Umsetzung
+
+| Technologie | Verwendung |
+|---|---|
+| HTML5 | Anwendungsstruktur |
+| CSS3 | Design und Benutzeroberfläche |
+| JavaScript | Anwendungslogik |
+| IndexedDB | Lokale Datenspeicherung |
+| Service Worker | Offline-Funktion und Cache |
+| Web App Manifest | PWA-Installation |
+| SVG | Bargeldabbildungen |
+| GitHub Pages | Bereitstellung der Anwendung |
+
+## 📦 Versionsverlauf
+
+### Version 1.2.1 – 12.12.2026
+**Fehlerkorrektur**
+
+- Fehlerhafte Darstellung der 1-Cent-Münze überarbeitet.
+- 1-Cent-Grafik direkt in die Anwendung eingebettet.
+- Service-Worker-Cache aktualisiert.
+- Bestehende Datenbankstruktur beibehalten.
+
+### Version 1.2 – 12.12.2026
+**Grafische Überarbeitung**
+
+- Realistischere Abbildungen aller Euro-Münzen.
+- 5-Euro-Münze durch einen Geldschein ersetzt.
+- Separate SVG-Grafiken für die Bargeldabbildungen.
+- Bestandsanzeige von „da“ auf „Stk.“ geändert.
+- „Münzbestand“ in „Bargeldbestand“ umbenannt.
+- Bargeldabbildungen in allen Bereichen vereinheitlicht.
+
+### Version 1.1 – 12.12.2026
+**Erweiterung der Buchungsverwaltung**
+
+- Nachträgliche Bearbeitung von Buchungen hinzugefügt.
+- Änderung von Datum, Uhrzeit und Bezeichnung ermöglicht.
+- Nachträgliche Korrektur der Stückzahlen ermöglicht.
+- Einklappbare Buchungsdetails eingeführt.
+- Automatische Neuberechnung bei Buchungskorrekturen.
+- Darstellung der Münzen überarbeitet.
+- Informationen zur Datensicherung verbessert.
+
+### Version 1.0 – 12.12.2026
+**Erstveröffentlichung**
+
+- Grundlegende Spardosenverwaltung.
+- Erfassung von Anfangsbeständen.
+- Einnahmen- und Ausgabenbuchungen.
+- Stückgenaue Bargeldverwaltung.
+- Automatische Zeitstempel.
+- Buchungsverlauf mit Löschfunktion.
+- Tages-, Monats-, Jahres- und Gesamtstatistik.
+- Grafische Spardose mit individuellem Sparziel.
+- Hell- und Dunkelmodus.
+- Lokale Datenspeicherung.
+- Backup-Export und -Import.
+- Offline-Funktion.
+- Installation als iPhone-PWA.
+
+## ⚠️ Wichtige Hinweise
+
+Die Buchungsdaten werden ausschließlich lokal auf dem
+verwendeten Gerät gespeichert.
+
+Beim Löschen von Browser- oder App-Daten sowie bei einem
+Gerätewechsel können die gespeicherten Daten verloren gehen.
+
+Es wird daher empfohlen, regelmäßig eine Datensicherung
+über die Einstellungen der App zu erstellen.
+
+## 👨‍💻 Entwicklung
+
+Entwickelt von Malte mit Unterstützung von ChatGPT.
+
+Projektstart: 12. Dezember 2026
+
+---
+
+**Meine Spardose – Jeder Cent zählt.** 🐷
