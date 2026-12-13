@@ -100,6 +100,22 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.4.0 – 13.12.2026
+**Cloud-Synchronisierung**
+
+- Optionale Cloud-Anbindung über Supabase.
+- Anmeldung per E-Mail und Passwort.
+- Geräteübergreifende Synchronisierung.
+- Synchronisierung sämtlicher Spardosen und Buchungen.
+- Weiterhin vollständige lokale Bargeldverwaltung.
+- Automatische Synchronisierungsversuche.
+- Manueller Synchronisierungsbutton.
+- Anzeige des Synchronisierungsstatus.
+- Erkennung von Datenkonflikten.
+- Manuelle Konfliktauflösung.
+- Lokale Datensicherung weiterhin verfügbar.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.3.0 – 13.12.2026
 **Mehrere Spardosen**
 
