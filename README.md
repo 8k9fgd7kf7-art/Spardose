@@ -100,6 +100,18 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.8.1 – 13.12.2026
+**Verbesserte Gelderkennung (Beta)**
+
+- Mehrstufige Hintergrundanalyse.
+- Farb- und Konturanalyse.
+- Verbesserte Geldscheinerkennung.
+- Automatische Größenreferenz.
+- Nummerierte Objektdiagnose.
+- Manuelle Korrektur weiterhin möglich.
+- Vollständig lokale Verarbeitung.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.8.0 – 13.12.2026
 **Lokale Gelderkennung (Beta)**
 
