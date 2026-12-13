@@ -100,6 +100,23 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.8.0 – 13.12.2026
+**Lokale Gelderkennung (Beta)**
+
+- Geld fotografieren oder Foto auswählen.
+- Lokale Bilderkennung ohne externe API.
+- Automatische Erkennung von Geldstück-Konturen.
+- Nummerierte Markierungen im Foto.
+- Wertvorschläge anhand einer Größenreferenz.
+- Manuelle Korrektur der Erkennungswerte.
+- Übernahme der Stückzahlen in die Buchungsmaske.
+- Einnahme standardmäßig vorausgewählt.
+- Wechsel zwischen Einnahme und Ausgabe.
+- Keine automatische Buchung.
+- Keine Übertragung der Fotos.
+- Keine laufenden API-Kosten.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.7.2 – 13.12.2026
 **Aufgeräumte Designeinstellungen**
 
