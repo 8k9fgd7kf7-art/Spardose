@@ -100,6 +100,22 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.5.0 – 13.12.2026
+**Erweiterte Statistik und Sparziel-Prognose**
+
+- Historische Entwicklung des Bargeldbestands.
+- Interaktives Bestandsdiagramm.
+- Tages-, Monats- und Jahresauswertungen.
+- Einzel- und Gesamtstatistik aller Spardosen.
+- Durchschnittliche Netto-Sparbeträge.
+- Ermittlung des besten Sparmonats.
+- Vormonats- und Vorjahresvergleich.
+- Automatische Sparziel-Prognose.
+- Sparbetragsberechnung zum Wunschdatum.
+- Vollständig offline verfügbare Statistik.
+- Bestehende Cloud-Synchronisierung beibehalten.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.4.1 – 13.12.2026
 **Intelligente Cloud-Synchronisierung**
 
