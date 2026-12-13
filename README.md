@@ -100,6 +100,21 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.7.0 – 13.12.2026
+**Individuelle Designauswahl**
+
+- Vier unterschiedliche Spardosen-Modelle.
+- Acht individuelle App-Farben.
+- Separate Farbe und Modell je Spardose.
+- Live-Vorschau in den Einstellungen.
+- Unterstützung aller Darstellungsmodi.
+- Dynamische Füllstände.
+- Bestehende Buchungsanimationen beibehalten.
+- Cloud-Synchronisierung der Designeinstellungen.
+- Abwärtskompatibilität bestehender Daten.
+- Vollständig offline nutzbar.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.6.0 – 13.12.2026
 **Schönere und interaktive Spardose**
 
