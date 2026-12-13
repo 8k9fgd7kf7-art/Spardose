@@ -100,6 +100,16 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.7.2 – 13.12.2026
+**Aufgeräumte Designeinstellungen**
+
+- Designbereich standardmäßig eingeklappt.
+- Ein- und ausklappbare Designauswahl.
+- Button „App-Farbe übernehmen“ entfernt.
+- Bestehende Designvorschau unverändert.
+- Automatische Speicherung beibehalten.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.7.1 – 13.12.2026
 **Vollständiges dynamisches Farbdesign**
 
