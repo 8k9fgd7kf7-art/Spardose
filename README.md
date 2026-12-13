@@ -100,6 +100,22 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.3.0 – 13.12.2026
+**Mehrere Spardosen**
+
+- Verwaltung mehrerer unabhängiger Spardosen.
+- Individuelle Namen und Sparziele.
+- Separate Bargeldbestände und Buchungsverläufe.
+- Gesamtübersicht aller Spardosen.
+- Separate Statistiken je Spardose.
+- Stückgenaue Umbuchungen zwischen Spardosen.
+- Umbuchungen ohne Verfälschung der Sparstatistik.
+- Gemeinsame Datensicherung aller Spardosen.
+- Abwärtskompatibler Import älterer Backups.
+- Automatische Migration bestehender Buchungsdaten.
+- Erweiterung der Datenstruktur.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.2.3 – 13.12.2026
 **Verbesserung der Datensicherheit**
 
