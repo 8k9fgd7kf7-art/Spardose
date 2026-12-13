@@ -100,6 +100,22 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.6.0 – 13.12.2026
+**Schönere und interaktive Spardose**
+
+- Neues transparentes Sparglas.
+- Illustrierte Münzen und Geldscheine.
+- Dynamischer Füllstand entsprechend dem Sparziel.
+- Animationen bei Einnahmen und Ausgaben.
+- Interaktive Wackelanimation beim Antippen.
+- Konfetti beim Erreichen des Sparziels.
+- Optionaler Münzklang.
+- Individuelle Animationseinstellungen.
+- Berücksichtigung reduzierter Systemanimationen.
+- Vollständig offline nutzbar.
+- Bestehende Cloud-Synchronisierung beibehalten.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.5.0 – 13.12.2026
 **Erweiterte Statistik und Sparziel-Prognose**
 
