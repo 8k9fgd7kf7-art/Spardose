@@ -100,6 +100,18 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.4.1 – 13.12.2026
+**Intelligente Cloud-Synchronisierung**
+
+- Automatische Zusammenführung unabhängiger Änderungen.
+- Abgleich anhand eindeutiger Buchungs-IDs.
+- Berücksichtigung von Löschungen und Korrekturen.
+- Verbesserte Offline-Synchronisierung.
+- Schutz vor doppelten Buchungen.
+- Prüfung des zusammengeführten Bargeldbestands.
+- Verbesserte Erkennung von Datenkonflikten.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.4.0 – 13.12.2026
 **Cloud-Synchronisierung**
 
