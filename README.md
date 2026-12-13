@@ -100,6 +100,20 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.7.1 – 13.12.2026
+**Vollständiges dynamisches Farbdesign**
+
+- App-weites dynamisches Farbsystem.
+- Farblich abgestimmte Hintergründe und Karten.
+- Angepasste Buttons und Eingabefelder.
+- Dynamische Rahmen und Trennlinien.
+- Verbesserte Navigation und Diagrammfarben.
+- Optimierter Textkontrast.
+- Individuelle Farbabstufungen für Light- und Darkmode.
+- Unabhängige Spardosenfarben beibehalten.
+- Bestehende Cloud-Synchronisierung beibehalten.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.7.0 – 13.12.2026
 **Individuelle Designauswahl**
 
