@@ -100,6 +100,18 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.2.3 – 13.12.2026
+**Verbesserung der Datensicherheit**
+
+- Neuer Einstellungsbereich „Speicherschutz“.
+- Automatische Prüfung des Speicherstatus.
+- Anzeige des aktuellen Speicherschutzes.
+- Anfrage-Button nur bei fehlendem Speicherschutz.
+- Erneute Prüfung bei Rückkehr zur App.
+- Hinweise bei fehlender Browserunterstützung.
+- Service-Worker-Cache aktualisiert.
+- Bestehende Datenbankstruktur beibehalten.
+
 ### Version 1.2.2 – 12.12.2026
 **Designoptimierung**
 
