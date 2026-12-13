@@ -100,6 +100,17 @@ Eine Installation über den App Store ist nicht erforderlich.
 
 ## 📦 Versionsverlauf
 
+### Version 1.8.2 – 13.12.2026
+**Entfernung der experimentellen Gelderkennung**
+
+- Gelderkennung vollständig entfernt.
+- Kamera- und Fotoauswahl entfernt.
+- Diagnosemodus entfernt.
+- Nicht mehr benötigten Programmcode bereinigt.
+- Alle übrigen Funktionen unverändert.
+- Bestehende Daten weiterhin kompatibel.
+- Service-Worker-Cache aktualisiert.
+
 ### Version 1.8.1 – 13.12.2026
 **Verbesserte Gelderkennung (Beta)**
 
