@@ -1,7 +1,6 @@
-
 # 🐷 Meine Spardose
 
-![Version](https://img.shields.io/badge/Version-1.8.3-green)
+![Version](https://img.shields.io/badge/Version-1.8.4-green)
 ![Plattform](https://img.shields.io/badge/Plattform-iOS-blue)
 ![Kosten](https://img.shields.io/badge/Kosten-Kostenlos-green)
 ![Offline](https://img.shields.io/badge/Offline-Verfügbar-orange)
@@ -99,6 +98,19 @@ Eine Installation über den App Store ist nicht erforderlich.
 | GitHub Pages | Bereitstellung der Anwendung |
 
 ## 📦 Versionsverlauf
+
+### Version 1.8.4 – 15.12.2026
+**Individuelle Übersicht & Bargeldanalyse**
+
+- Ringdiagramm für Geldscheine, Münzgeld und Kupfergeld nach Geldwert.
+- Beträge, Prozentanteile und Stückzahlen in der Statistik.
+- Kompakte Bargeldanalyse auf der Übersichtsseite.
+- Einzel- und Gesamtansicht.
+- Übersichtselemente einzeln ein- und ausblendbar und per Pfeiltasten sortierbar.
+- Automatische Speicherung, Backup und Cloud-Synchronisierung der Übersichtseinstellungen.
+- Zoomsperren für iPhone einschließlich Eingabefelder, soweit vom Browser unterstützt.
+- Service-Worker-Cache aktualisiert.
+- Vor Nutzung der neuen Einstellungen alle Geräte aktualisieren. Keine SQL-Änderung erforderlich.
 
 ### Version 1.8.3 – 15.12.2026
 **Sparbuchüberträge & Sparrückblick**
