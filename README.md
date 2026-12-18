@@ -1,6 +1,6 @@
 # 🐷 Meine Spardose
 
-![Version](https://img.shields.io/badge/Version-1.8.4-green)
+![Version](https://img.shields.io/badge/Version-1.8.5-green)
 ![Plattform](https://img.shields.io/badge/Plattform-iOS-blue)
 ![Kosten](https://img.shields.io/badge/Kosten-Kostenlos-green)
 ![Offline](https://img.shields.io/badge/Offline-Verfügbar-orange)
@@ -98,6 +98,18 @@ Eine Installation über den App Store ist nicht erforderlich.
 | GitHub Pages | Bereitstellung der Anwendung |
 
 ## 📦 Versionsverlauf
+
+### Version 1.8.5 – 19.12.2026
+**Spartempo & Designoptimierung**
+
+- Neues dunkelblaues App-Icon mit Schweinchen.
+- Hellblaue Geldscheine im Ringdiagramm.
+- Gesamten Bargeldbestand beim Sparbuchübertrag übernehmen.
+- Spartempo für sieben feste Sparbeträge auf Basis des Netto-Sparerfolgs.
+- Optionale sortierbare Spartempo-Karte auf der Übersichtsseite.
+- Eigene farblich angepasste Dialoge für Eingaben, Bestätigungen und Hinweise.
+- Bestehende Datenstruktur und Cloud-Synchronisierung beibehalten.
+- Service-Worker-Cache aktualisiert.
 
 ### Version 1.8.4 – 15.12.2026
 **Individuelle Übersicht & Bargeldanalyse**
