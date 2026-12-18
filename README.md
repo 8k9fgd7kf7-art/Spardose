@@ -1,6 +1,6 @@
 # 🐷 Meine Spardose
 
-![Version](https://img.shields.io/badge/Version-1.8.5-green)
+![Version](https://img.shields.io/badge/Version-1.8.6-green)
 ![Plattform](https://img.shields.io/badge/Plattform-iOS-blue)
 ![Kosten](https://img.shields.io/badge/Kosten-Kostenlos-green)
 ![Offline](https://img.shields.io/badge/Offline-Verfügbar-orange)
@@ -98,6 +98,16 @@ Eine Installation über den App Store ist nicht erforderlich.
 | GitHub Pages | Bereitstellung der Anwendung |
 
 ## 📦 Versionsverlauf
+
+### Version 1.8.6 – 19.12.2026
+**Übersicht & Feinschliff**
+
+- Spartempo in Jahren, Monaten und Tagen (365 Tage pro Jahr, 30 Tage pro Monat, maximal 11 Monate je Jahr).
+- Dezente Versionsanzeige auf der Übersichtsseite.
+- Individuell einklappbare Übersichtskarten mit Kurzinformationen und animierten Pfeilen.
+- Klappzustände lokal gespeichert und über die bestehende Übersichtskonfiguration synchronisiert.
+- Bestehende Sichtbarkeit und Reihenfolge erhalten; Karten zunächst ausgeklappt.
+- Service-Worker-Cache aktualisiert.
 
 ### Version 1.8.5 – 19.12.2026
 **Spartempo & Designoptimierung**
